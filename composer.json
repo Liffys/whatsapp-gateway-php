@@ -1,0 +1,24 @@
+{
+  "name": "whatsapp-gateway/php-sdk",
+  "description": "PHP SDK for WhatsApp Gateway customer API and webhooks.",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.0",
+    "ext-json": "*",
+    "ext-curl": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "WhatsAppGateway\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "WhatsAppGateway\\Tests\\": "tests/"
+    }
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^9.6 || ^10.0"
+  }
+}
